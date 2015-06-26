@@ -1,6 +1,6 @@
-**# Desenvolvimento Front End
+****Desenvolvimento Front End
 
-**### 1) O que é Desenvolvimento Front End?
+1) O que é Desenvolvimento Front End?
 • É toda a apresentação visual de um site.
 • É a forma como o conteúdo se apresenta na tela.
 • É a estrutura hierárquica das informações e a aplicação do design para a exibição das informações.
