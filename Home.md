@@ -47,15 +47,15 @@ Para mais detalhes, ler o site [Leandro Oriente](http://leandrooriente.com/como-
 * Domínio total do JavaScript 
 * Domínio/conhecimento em algum Framework é um diferencial (Angularjs - menino de ouro do Google, Backbone, PhoneGap - para mobile, Knockout, Ember)
 
-**### 7) Sites para estudar conteúdo de Desenvolvimento Front End:**
-• Maujor - [http://www.maujor.com/index.php]
+### 7) Sites para estudar conteúdo de Desenvolvimento Front End:
+Maujor - [http://www.maujor.com/index.php]
 
-**### 8) Livros para ler sobre o desenvolvimento Front End:**
-• jQuery (Use a Cabeça)
-• JavaScript - Guia do Programador (Novatec)
-• Ajax com jQuery (Novatec)
-• jQuery - A Biblioteca do Programador JavaScript (Novatec)
+### 8) Livros para ler sobre o desenvolvimento Front End:
+* jQuery (Use a Cabeça)
+* JavaScript - Guia do Programador (Novatec)
+* Ajax com jQuery (Novatec)
+* jQuery - A Biblioteca do Programador JavaScript (Novatec)
 
-**### 9) IDEs recomendadas:**
-• Notepad++
-• Sublime
+### 9) IDEs recomendadas:
+* Notepad++
+* Sublime
